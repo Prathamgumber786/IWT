@@ -1,0 +1,34 @@
+Name: Pratham Gumber
+Practical 14: Flexbox Food Menu
+
+========== index.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Menu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Canteen Menu</h1>
+<main class="menu">
+  <article class="item"><h2>Sandwich</h2><p>Rs. 60</p></article>
+  <article class="item"><h2>Burger</h2><p>Rs. 80</p></article>
+  <article class="item"><h2>Pasta</h2><p>Rs. 120</p></article>
+  <article class="item"><h2>Coffee</h2><p>Rs. 50</p></article>
+  <article class="item"><h2>Dosa</h2><p>Rs. 90</p></article>
+  <article class="item"><h2>Juice</h2><p>Rs. 40</p></article>
+</main>
+</body>
+</html>
+
+========== style.css ==========
+
+/* Name: Pratham Gumber */
+body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 1rem; color: #222; }
+
+.menu { display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 1rem; }
+.item { flex: 1 1 200px; max-width: 300px; border: 1px solid #ddd; border-radius: 8px; text-align: center; }

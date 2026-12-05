@@ -1,0 +1,38 @@
+Name: Pratham Gumber
+Practical 17: Transforms and Animations
+
+========== index.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transforms and Animations</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1 class="title">CSS Animations</h1>
+<img class="pic" src="photo.jpg" alt="Sample banner" width="320" height="180">
+<p><button>Hover Me</button></p>
+<div class="card">Rotating card</div>
+<div class="loader" aria-hidden="true"></div>
+</body>
+</html>
+
+========== style.css ==========
+
+/* Name: Pratham Gumber */
+body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 1rem; color: #222; }
+
+.title { animation: slide 1s ease-out; }
+.pic, button, .card { transition: transform .3s, background-color .3s; }
+.pic:hover { transform: scale(1.1); }
+button:hover { transform: translateY(-4px); background: #fbbf24; }
+.card { width: 200px; padding: 2rem; background: #bfdbfe; }
+.card:hover { transform: rotate(5deg) skew(3deg); }
+.loader { width: 40px; height: 40px; margin: 2rem; border: 5px solid #ddd; border-top-color: #1d4ed8; border-radius: 50%; animation: spin 1s linear infinite; }
+@keyframes slide { from { transform: translateX(-100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

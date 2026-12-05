@@ -1,0 +1,49 @@
+Name: Pratham Gumber
+Practical 21: Testing and Optimization
+
+========== index.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Optimized College Event</title>
+<link rel="stylesheet" href="style.min.css">
+</head>
+<body>
+<h1>College Event Gallery</h1>
+<main>
+  <img src="images/event1.jpg" alt="Event poster 1" width="640" height="360" loading="lazy">
+  <img src="images/event2.jpg" alt="Event poster 2" width="640" height="360" loading="lazy">
+  <img src="images/event3.jpg" alt="Event poster 3" width="640" height="360" loading="lazy">
+</main>
+</body>
+</html>
+
+========== style.min.css ==========
+
+/* Name: Pratham Gumber */
+body{font-family:Arial,sans-serif;margin:0;padding:1rem}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}img{width:100%;height:auto}
+
+========== test-report.md ==========
+
+# Testing and Optimization Report
+Name: Pratham Gumber
+
+## Optimizations in the code
+- Compressed JPEG images with set width and height
+- Lazy loading for images
+- Minified CSS
+- Responsive grid layout
+
+## Test results (fill after testing)
+| Browser / Device | Screen width | Layout OK? | Issues |
+|---|---|---|---|
+| Chrome | | | |
+| Firefox | | | |
+| Edge | | | |
+| Mobile | | | |
+
+Lighthouse performance score:

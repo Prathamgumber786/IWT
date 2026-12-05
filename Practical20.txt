@@ -1,0 +1,76 @@
+Name: Pratham Gumber
+Practical 20: Debugging and Validation
+
+========== buggy.css ==========
+
+/* Name: Pratham Gumber */
+.row { display: flex; justify-content: centre; }
+.box { padding: 20px; margin: 10px; border: 1px solid black }
+h1 { colour: navy; text-align: center
+}
+
+========== buggy.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<!-- This file contains deliberate errors for debugging practice. -->
+<html>
+<head>
+<title>College Website</title>
+<link rel="stylesheet" href="buggy.css">
+</head>
+<body>
+<h1>Our College</h2>
+<nav><a href="#abuot">About</a></nav>
+<div class="row"><div class="box">Library</div><div class="box">Labs</div>
+<section id="about"><p>Welcome to our college.</section>
+<img src="campus.png">
+</body>
+</html>
+
+========== errors-fixed.md ==========
+
+# Errors Found and Corrected
+Name: Pratham Gumber
+
+| Error | Correction |
+|---|---|
+| Missing `lang`, charset and viewport | Added |
+| `<h1>` closed with `</h2>` | Closed with `</h1>` |
+| Broken link `#abuot` | `#about` |
+| Unclosed `div` and `p` | Closed |
+| Image path `campus.png` does not exist | `campus.jpg` |
+| Image without `alt` | Added `alt` |
+| `justify-content: centre` | `center` |
+| `colour` | `color` |
+| Missing semicolons | Added |
+
+Validate with https://validator.w3.org and https://jigsaw.w3.org/css-validator/
+
+========== fixed.css ==========
+
+/* Name: Pratham Gumber */
+.row { display: flex; justify-content: center; }
+.box { padding: 20px; margin: 10px; border: 1px solid black; }
+h1 { color: navy; text-align: center; }
+img { max-width: 100%; height: auto; }
+
+========== fixed.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Website</title>
+<link rel="stylesheet" href="fixed.css">
+</head>
+<body>
+<h1>Our College</h1>
+<nav><a href="#about">About</a></nav>
+<div class="row"><div class="box">Library</div><div class="box">Labs</div></div>
+<section id="about"><p>Welcome to our college.</p></section>
+<img src="campus.jpg" alt="College campus banner" width="640" height="360">
+</body>
+</html>

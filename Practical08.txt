@@ -1,0 +1,32 @@
+Name: Pratham Gumber
+Practical 8: SEO Course Webpage
+
+========== index.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Web Technologies Course | HTML5, CSS3, Bootstrap</title>
+<meta name="description" content="Online college course on HTML5, CSS3 and Bootstrap for beginners.">
+<meta name="keywords" content="HTML5, CSS3, Bootstrap, web course">
+<meta name="author" content="Pratham Gumber">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header><h1>Online Web Technologies Course</h1></header>
+<main>
+  <section><h2>What You Will Learn</h2><p>HTML5, CSS3, Bootstrap, testing and deployment.</p></section>
+  <section><h2>Who Should Join</h2><p>Beginners who want to build responsive websites.</p></section>
+</main>
+<footer><p>Online College Course</p></footer>
+</body>
+</html>
+
+========== favicon.svg ==========
+
+<!-- Name: Pratham Gumber -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#1d4ed8"/><text x="16" y="22" font-size="16" text-anchor="middle" fill="#fff">W</text></svg>

@@ -1,0 +1,43 @@
+Name: Pratham Gumber
+Practical 9: Student Portal UI UX
+
+========== index.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Student Portal</h1></header>
+<nav><a href="#dashboard">Dashboard</a><a href="#notices">Notices</a><a href="#contact">Help</a></nav>
+<main>
+  <section id="dashboard" class="card"><h2>Dashboard</h2><p>View your courses and attendance.</p><a class="btn" href="#notices">View Notices</a></section>
+  <section id="notices" class="card"><h2>Notices</h2><p>Lab records are due this week.</p></section>
+  <section id="contact" class="card"><h2>Help Request</h2>
+    <form action="#sent">
+      <label for="msg">Your message</label>
+      <textarea id="msg" required></textarea>
+      <button class="btn" type="submit">Send</button>
+    </form>
+    <p id="sent" class="feedback" role="status">Your request has been recorded (demo).</p>
+  </section>
+</main>
+</body>
+</html>
+
+========== style.css ==========
+
+/* Name: Pratham Gumber */
+body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 1rem; color: #222; }
+
+nav a { margin-right: 1rem; color: #1d4ed8; }
+.card { border: 1px solid #ddd; border-radius: 8px; padding: 1rem; margin: 1rem 0; }
+.btn { background: #1d4ed8; color: #fff; border: 0; border-radius: 6px; padding: .5rem 1rem; text-decoration: none; }
+textarea { display: block; width: 100%; max-width: 400px; margin: .5rem 0; }
+.feedback { display: none; color: #166534; }
+.feedback:target { display: block; }

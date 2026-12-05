@@ -1,0 +1,35 @@
+Name: Pratham Gumber
+Practical 15: Responsive News Portal
+
+========== index.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Daily News</h1></header>
+<main>
+  <article><h2>Campus</h2><p>Tech fest announced.</p></article>
+  <article><h2>Sports</h2><p>Inter-college matches begin.</p></article>
+  <article><h2>Technology</h2><p>Web development workshop.</p></article>
+</main>
+</body>
+</html>
+
+========== style.css ==========
+
+/* Name: Pratham Gumber */
+body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 1rem; color: #222; }
+
+header { background: #111827; color: #fff; text-align: center; min-height: 15vh; }
+h1 { font-size: clamp(1.5rem, 5vw, 3rem); }
+main { display: grid; grid-template-columns: 1fr; gap: 1rem; width: 95%; margin: 1rem auto; }
+article { border-bottom: 2px solid #111827; }
+@media (min-width: 600px) { main { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 992px) { main { grid-template-columns: repeat(3, 1fr); width: 80vw; } }

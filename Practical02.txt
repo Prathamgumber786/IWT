@@ -1,0 +1,27 @@
+Name: Pratham Gumber
+Practical 2: Personal Profile Webpage
+
+========== index.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pratham Gumber | Profile</title>
+</head>
+<body>
+<h1>Pratham Gumber</h1>
+<h2>About Me</h2>
+<p>I am a <b>B.E. Computer Science</b> student at <em>Chitkara University</em>.</p>
+<h2>Interests</h2>
+<p><mark>Web development</mark>, <i>programming</i> and <u>problem solving</u>.</p>
+<h3>Text Formatting</h3>
+<p>H<sub>2</sub>O, x<sup>2</sup>, <del>old</del> <ins>new</ins>, <small>small text</small></p>
+<!-- Hyperlinks -->
+<h2>Links</h2>
+<p><a href="https://github.com" target="_blank" rel="noopener">GitHub</a> |
+<a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a></p>
+</body>
+</html>

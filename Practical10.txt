@@ -1,0 +1,44 @@
+Name: Pratham Gumber
+Practical 10: Accessible Webpage
+
+========== index.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessible College Page</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><h1>Our College</h1></header>
+<nav aria-label="Main"><a href="#main">Home</a> <a href="#enquiry">Enquiry</a></nav>
+<main id="main" tabindex="-1">
+  <img src="campus.jpg" alt="Illustration banner labelled College Campus" width="640" height="360">
+  <section id="enquiry" aria-labelledby="eh">
+    <h2 id="eh">Enquiry</h2>
+    <form action="#">
+      <label for="n">Name</label> <input id="n" name="name" autocomplete="name" required>
+      <label for="e">Email</label> <input id="e" type="email" name="email" autocomplete="email" aria-describedby="hint" required>
+      <small id="hint">Example: you@example.com</small>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+</main>
+<footer><p>College Information Page</p></footer>
+</body>
+</html>
+
+========== style.css ==========
+
+/* Name: Pratham Gumber */
+body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 1rem; color: #222; }
+
+img { max-width: 100%; height: auto; }
+label, input, small, button { display: block; margin-bottom: .5rem; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { position: static; }
+a:focus-visible, input:focus-visible, button:focus-visible { outline: 3px solid #f59e0b; }

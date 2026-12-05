@@ -1,0 +1,32 @@
+Name: Pratham Gumber
+Practical 11: Inline Internal External CSS
+
+========== index.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Types of CSS</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  h2 { color: #1d4ed8; text-decoration: underline; }
+</style>
+</head>
+<body>
+<h1 style="color: #b91c1c;">Inline CSS</h1>
+<h2>Internal CSS</h2>
+<p class="box">External CSS with colors, units and typography.</p>
+<p id="note">Text styling using an ID selector.</p>
+</body>
+</html>
+
+========== style.css ==========
+
+/* Name: Pratham Gumber */
+body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 1rem; color: #222; }
+
+.box { background: #fef3c7; padding: 1em; width: 80%; font-size: 1.2rem; font-family: Georgia, serif; }
+#note { font-style: italic; letter-spacing: 1px; text-transform: capitalize; color: rgb(22, 101, 52); }

@@ -1,0 +1,25 @@
+Name: Pratham Gumber
+Practical 5: College Event Multimedia
+
+========== index.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Tech Fest</title>
+</head>
+<body>
+<h1>College Tech Fest</h1>
+<img src="media/event.jpg" alt="Tech Fest banner" width="640" height="360" style="max-width:100%;height:auto">
+<h2>Event Audio</h2>
+<audio controls src="media/tone.mp3">Your browser does not support audio.</audio>
+<h2>Event Video</h2>
+<video controls width="640" poster="media/event.jpg" style="max-width:100%">
+  <source src="media/clip.mp4" type="video/mp4">
+  Your browser does not support video.
+</video>
+</body>
+</html>

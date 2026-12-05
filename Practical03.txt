@@ -1,0 +1,25 @@
+Name: Pratham Gumber
+Practical 3: Semantic Department Webpage
+
+========== index.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSE Department</title>
+</head>
+<body>
+<header><h1>Department of Computer Science and Engineering</h1></header>
+<nav><a href="#about">About</a> | <a href="#programmes">Programmes</a> | <a href="#news">News</a></nav>
+<main>
+  <section id="about"><h2>About</h2><p>The department teaches programming, systems and web technologies.</p></section>
+  <section id="programmes"><h2>Programmes</h2><p>B.E. Computer Science and Engineering.</p></section>
+  <article id="news"><h2>News</h2><p>Web Technologies lab sessions are in progress.</p></article>
+  <aside><h3>Quick Info</h3><p>Course code: 26CSE0106</p></aside>
+</main>
+<footer><p>&copy; 2026 Department of CSE</p></footer>
+</body>
+</html>

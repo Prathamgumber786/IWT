@@ -1,0 +1,25 @@
+Name: Pratham Gumber
+Practical 22: GitHub Pages Deployment
+
+========== README.md ==========
+
+# Deploying on GitHub Pages
+Name: Pratham Gumber
+
+1. Create a public repository on GitHub, for example `iwt-lab-programs`.
+2. Run inside the project folder:
+
+```bash
+git init
+git add .
+git commit -m "Add IWT lab programs"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/iwt-lab-programs.git
+git push -u origin main
+```
+
+3. Open Settings > Pages.
+4. Source: Deploy from a branch. Branch: `main`, folder: `/ (root)`. Save.
+5. Wait a few minutes, then open `https://YOUR-USERNAME.github.io/iwt-lab-programs/`.
+
+Live URL:

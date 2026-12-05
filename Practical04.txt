@@ -1,0 +1,39 @@
+Name: Pratham Gumber
+Practical 4: Course Information Webpage
+
+========== index.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Information</title>
+</head>
+<body>
+<h1>Introduction to Web Technologies</h1>
+<nav><a href="#units">Units</a> | <a href="#schedule">Schedule</a> | <a href="#books">Books</a></nav>
+<h2 id="units">Units</h2>
+<ol>
+  <li>Web Basics
+    <ul><li>Internet and HTTP</li><li>DNS and Hosting</li></ul>
+  </li>
+  <li>HTML5</li>
+  <li>CSS3
+    <ul><li>Flexbox</li><li>Media Queries</li></ul>
+  </li>
+  <li>Bootstrap</li>
+</ol>
+<h2 id="schedule">Course Details</h2>
+<table border="1" cellpadding="6">
+  <tr><th>Code</th><th>L-T-P</th><th>Credits</th></tr>
+  <tr><td>26CSE0106</td><td>2-0-4</td><td>4</td></tr>
+</table>
+<h2 id="books">Books and Resources</h2>
+<ul>
+  <li>HTML and CSS by Jon Duckett</li>
+  <li><a href="https://developer.mozilla.org/en-US/docs/Web">MDN Web Docs</a></li>
+</ul>
+</body>
+</html>

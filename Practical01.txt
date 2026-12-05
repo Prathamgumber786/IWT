@@ -1,0 +1,55 @@
+Name: Pratham Gumber
+Practical 1: Client Server Architecture
+
+========== index.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Client-Server Architecture</title>
+</head>
+<body>
+<h1>Client-Server Architecture</h1>
+<p>A <strong>client</strong> (browser) sends a request over the network. A <strong>server</strong> processes it and returns a response.</p>
+<pre>Browser  -- HTTP request  --&gt;  Server
+Browser  &lt;-- HTTP response --  Server</pre>
+<h2>Steps</h2>
+<ol>
+  <li>The user enters a URL.</li>
+  <li>DNS resolves the domain name to an IP address.</li>
+  <li>The browser connects to the server (TCP, plus TLS for HTTPS).</li>
+  <li>The browser sends an HTTP request.</li>
+  <li>The server sends a status code, headers and body.</li>
+  <li>The browser renders the page.</li>
+</ol>
+<h2>Observe in Developer Tools</h2>
+<ol>
+  <li>Press F12 and open the Network tab.</li>
+  <li>Reload this page.</li>
+  <li>Select a request and read its Headers and Response.</li>
+</ol>
+<h2>Common Methods and Status Codes</h2>
+<table border="1" cellpadding="6">
+  <tr><th>Method</th><th>Use</th><th>Status</th><th>Meaning</th></tr>
+  <tr><td>GET</td><td>Read</td><td>200</td><td>OK</td></tr>
+  <tr><td>POST</td><td>Create</td><td>201</td><td>Created</td></tr>
+  <tr><td>PUT</td><td>Update</td><td>404</td><td>Not Found</td></tr>
+  <tr><td>DELETE</td><td>Remove</td><td>500</td><td>Server Error</td></tr>
+</table>
+</body>
+</html>
+
+========== observations.md ==========
+
+# HTTP Observations
+Name: Pratham Gumber
+
+Fill this from the Network tab of your own browser.
+
+| Request URL | Method | Status | Content-Type | Size | Time |
+|---|---|---|---|---|---|
+| | | | | | |
+| | | | | | |

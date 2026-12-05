@@ -1,0 +1,35 @@
+Name: Pratham Gumber
+Practical 16: Pseudo Classes and Elements
+
+========== index.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pseudo-classes and Pseudo-elements</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Course Topics</h1>
+<ul><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>Deployment</li></ul>
+<p><a href="https://developer.mozilla.org">Read more</a></p>
+<input type="text" aria-label="Search" placeholder="Click to focus">
+</body>
+</html>
+
+========== style.css ==========
+
+/* Name: Pratham Gumber */
+body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 1rem; color: #222; }
+
+li:nth-child(even) { background: #f1f5f9; }
+li:first-child { font-weight: bold; }
+li:hover { color: #1d4ed8; }
+h1::before { content: "\2605 "; color: #f59e0b; }
+a::after { content: " \2197"; }
+a:visited { color: #7c3aed; }
+input:focus { outline: 3px solid #1d4ed8; }
+h1::first-letter { font-size: 1.5em; }

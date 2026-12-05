@@ -1,0 +1,38 @@
+Name: Pratham Gumber
+Practical 12: CSS Selectors and Specificity
+
+========== index.html ==========
+
+<!DOCTYPE html>
+<!-- Name: Pratham Gumber -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selectors and Specificity</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="profile" id="student">
+  <h1>Pratham Gumber</h1>
+  <p>Element selector and inherited font.</p>
+  <p class="highlight">Class selector.</p>
+  <p class="highlight" id="special">ID overrides class (higher specificity).</p>
+  <a href="https://github.com">Attribute selector link</a>
+  <ul><li>HTML</li><li>CSS</li></ul>
+</div>
+</body>
+</html>
+
+========== style.css ==========
+
+/* Name: Pratham Gumber */
+body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 1rem; color: #222; }
+
+.profile { color: #334155; font-family: Verdana, sans-serif; }
+p { margin: .5rem 0; }
+.highlight { color: #1d4ed8; }
+#special { color: #b91c1c; }
+a[href^="https"] { font-weight: bold; }
+#student ul > li { list-style: square; }
+h1, ul { border-left: 4px solid #1d4ed8; }
