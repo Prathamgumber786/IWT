@@ -1,0 +1,13 @@
+PRACTICAL 20:
+
+Aim: A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Concepts Covered:
+- Browser Developer Tools
+- Inspecting elements and styles
+- Debugging HTML and CSS
+- Fixing alignment and broken links
+- HTML and CSS validation
+
+Result:
+The webpage's alignment, link, HTML, and CSS issues were identified and corrected using Browser Developer Tools. The corrected code was validated.
