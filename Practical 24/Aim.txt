@@ -1,0 +1,13 @@
+PRACTICAL 24:
+
+Aim: Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Concepts Covered:
+- HTML5
+- CSS3 and responsive design
+- Bootstrap
+- Testing and optimization
+- Deployment
+
+Result:
+A complete responsive website was developed and deployed as a mini project by integrating HTML5, CSS3, Bootstrap, testing, and optimization.
