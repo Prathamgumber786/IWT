@@ -1,0 +1,13 @@
+PRACTICAL 7:
+
+Aim: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Concepts Covered:
+- HTML5 form validation
+- required and pattern
+- min and max
+- minlength and maxlength
+- email and related input attributes
+
+Result:
+HTML5 validation was added to the registration form. The specified attributes help check required fields, input formats, and value limits.
