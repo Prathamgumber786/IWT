@@ -1,0 +1,13 @@
+PRACTICAL 15:
+
+Aim: A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Concepts Covered:
+- Responsive web design
+- Viewport units
+- Relative units
+- Breakpoints
+- Media queries
+
+Result:
+A responsive webpage was created using flexible units and media queries so that the layout can adapt to mobile, tablet, and desktop screen sizes.
