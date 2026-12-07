@@ -1,0 +1,12 @@
+PRACTICAL 4:
+
+Aim: Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Concepts Covered:
+- Ordered and unordered lists
+- Nested lists
+- HTML tables
+- Hyperlinks and navigation links
+
+Result:
+A course information webpage was developed. Lists and tables organized the course details, while links supported navigation.
