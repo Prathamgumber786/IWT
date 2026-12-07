@@ -1,0 +1,13 @@
+PRACTICAL 23:
+
+Aim: Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Concepts Covered:
+- Updating webpage content
+- Checking and correcting broken links
+- HTML and CSS validation
+- Accessibility checks
+- Responsive behavior testing
+
+Result:
+The deployed website was maintained by updating content, correcting broken links, validating code, and checking accessibility and responsive behavior.
