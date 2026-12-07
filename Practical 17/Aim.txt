@@ -1,0 +1,12 @@
+PRACTICAL 17:
+
+Aim: Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+Concepts Covered:
+- CSS transforms
+- CSS transitions
+- Keyframe animations
+- Animation of images, buttons, and cards
+
+Result:
+A website was enhanced with transforms, transitions, and keyframe animations applied to selected interface elements.
