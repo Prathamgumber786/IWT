@@ -1,0 +1,12 @@
+PRACTICAL 5:
+
+Aim: Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Concepts Covered:
+- HTML images
+- Audio element and attributes
+- Video element and attributes
+- Embedding multimedia
+
+Result:
+A college event webpage was created with images, audio, and video using suitable HTML5 elements and attributes.
