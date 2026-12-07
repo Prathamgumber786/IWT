@@ -1,0 +1,12 @@
+PRACTICAL 18:
+
+Aim: Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+Concepts Covered:
+- Bootstrap Grid System
+- Containers, rows, and columns
+- Responsive grid layout
+- Bootstrap utility classes
+
+Result:
+A webpage layout was developed using Bootstrap's grid system and utility classes to organize and style content.
