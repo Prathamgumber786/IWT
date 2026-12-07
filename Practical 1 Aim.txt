@@ -1,0 +1,12 @@
+PRACTICAL 1:
+
+Aim: Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Concepts Covered:
+- Client and server roles
+- HTTP request-response cycle
+- HTTP requests and responses
+- Browser Developer Tools and the Network panel
+
+Result:
+The client-server architecture was studied, and HTTP requests and responses were observed in Browser Developer Tools. This showed how a browser sends requests and receives responses from a server.
