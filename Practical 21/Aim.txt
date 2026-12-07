@@ -1,0 +1,13 @@
+PRACTICAL 21:
+
+Aim: A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Concepts Covered:
+- Cross-browser testing
+- Testing different screen sizes
+- Compatibility issues
+- Image optimization
+- CSS and media-resource optimization
+
+Result:
+The webpage was tested on different browsers and screen sizes. Compatibility issues were identified, and images, CSS, and media resources were optimized to improve loading performance.
