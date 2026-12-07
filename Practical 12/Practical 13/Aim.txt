@@ -1,0 +1,13 @@
+PRACTICAL 12:
+
+Aim: Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+Concepts Covered:
+- Element, class, and ID selectors
+- Attribute selectors
+- Combined selectors
+- CSS specificity
+- CSS inheritance
+
+Result:
+A student profile webpage was created using different CSS selectors. Specificity and inheritance were demonstrated through the applied styles.
